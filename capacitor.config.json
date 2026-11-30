@@ -1,5 +1,17 @@
 {
   "appId": "com.kokavcisi.app",
   "appName": "Kök Avcısı",
-  "webDir": "www"
+  "webDir": "www",
+  "backgroundColor": "#E9EEE7",
+  "android": {
+    "backgroundColor": "#E9EEE7"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 600,
+      "launchAutoHide": true,
+      "backgroundColor": "#2B3F8C",
+      "showSpinner": false
+    }
+  }
 }

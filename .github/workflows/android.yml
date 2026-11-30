@@ -32,6 +32,15 @@ jobs:
           npx cap add android
           npx cap sync android
 
+      - name: Uygulama simgesini üret
+        continue-on-error: true
+        run: npx --yes @capacitor/assets@3.0.5 generate --android --iconBackgroundColor "#2B3F8C" --iconBackgroundColorDark "#2B3F8C" --splashBackgroundColor "#2B3F8C" --splashBackgroundColorDark "#2B3F8C"
+
+      - name: Sabit imza anahtarını yerleştir (güncellemeler üst üste kurulabilsin)
+        run: |
+          mkdir -p ~/.android
+          cp keystore/debug.keystore ~/.android/debug.keystore
+
       - name: APK derle
         working-directory: android
         run: |
